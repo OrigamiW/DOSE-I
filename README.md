@@ -1,6 +1,6 @@
 # DOSE-I · Forecasting responsiveness under propofol
 
-[简体中文](README.zh-CN.md) · [ICASSP 2027 Grand Challenge](https://safe-ai-research.github.io/DOSE-I-Challenge/)
+[Simplified Chinese](README.zh-CN.md) · [ICASSP 2027 Grand Challenge](https://safe-ai-research.github.io/DOSE-I-Challenge/)
 
 The best of three submissions scored **0.6863 recording-balanced MAE**. It used 30 seconds of processed EEG (pEEG) and propofol dosing history to predict the MOAA/S responsiveness level (1–5) roughly one minute later, along with the direction of change.
 

@@ -1,5 +1,7 @@
 # Auxiliary models for DOSE-I
 
+[DOSE-I](../README.md) · [Simplified Chinese](README.zh-CN.md)
+
 This package fits the auxiliary classifiers for one recording-disjoint split and combines their predictions with a supplied five-class neural posterior. It also provides the four PK covariates for a neural classifier. Neural training, episode extraction and competition scoring sit outside this package.
 
 ## Run a synthetic example
